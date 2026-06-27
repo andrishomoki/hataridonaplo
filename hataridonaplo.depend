@@ -1,0 +1,62 @@
+# depslib dependency file v1.0
+1764542502 source:c:\users\andri\onedrive\dokumentumok\hataridonaplo\main.c
+	"debugmalloc.h"
+	<stdio.h>
+	<stdlib.h>
+	"naplo.h"
+	"listazas.h"
+	"fajlkezeles.h"
+	"felhasznaloi.h"
+
+1765382587 source:c:\users\andri\onedrive\dokumentumok\hataridonaplo\fajlkezeles.c
+	"debugmalloc.h"
+	"fajlkezeles.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1764542502 c:\users\andri\onedrive\dokumentumok\hataridonaplo\fajlkezeles.h
+	"naplo.h"
+
+1764542502 c:\users\andri\onedrive\dokumentumok\hataridonaplo\naplo.h
+
+1764542502 source:c:\users\andri\onedrive\dokumentumok\hataridonaplo\felhasznaloi.c
+	"debugmalloc.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"felhasznaloi.h"
+	"naplo.h"
+	"listazas.h"
+	"fajlkezeles.h"
+
+1764542502 c:\users\andri\onedrive\dokumentumok\hataridonaplo\felhasznaloi.h
+	"naplo.h"
+
+1764542502 c:\users\andri\onedrive\dokumentumok\hataridonaplo\listazas.h
+	"naplo.h"
+
+1764542502 source:c:\users\andri\onedrive\dokumentumok\hataridonaplo\naplo.c
+	"debugmalloc.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"naplo.h"
+
+1764416713 source:c:\users\andri\onedrive\dokumentumok\hataridonaplo\listazas.c
+	"debugmalloc.h"
+	<stdio.h>
+	<stdlib.h>
+	"listazas.h"
+
+1762100667 c:\users\andri\onedrive\dokumentumok\hataridonaplo\debugmalloc.h
+	<stdbool.h>
+	<stddef.h>
+	<stdlib.h>
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdarg.h>
+	<process.h>
+	<unistd.h>
+
